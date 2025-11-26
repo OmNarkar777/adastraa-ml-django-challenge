@@ -1,6 +1,6 @@
 # AdAstraa AI - ML + Django Challenge
 
-## 🎯 Project Overview
+## Project Overview
 
 This project is a complete end-to-end machine learning solution for predicting sales amounts from marketing campaign data. It includes data cleaning, feature engineering, model training, and a Django web application for CSV upload and prediction download.
 
@@ -8,7 +8,7 @@ This project is a complete end-to-end machine learning solution for predicting s
 
 ---
 
-## 📊 Model Performance
+## Model Performance
 
 ```
 Training Metrics:
@@ -22,7 +22,7 @@ Training Metrics:
 
 ---
 
-## 🔧 Data Cleaning & Preprocessing
+## Data Cleaning & Preprocessing
 
 The pipeline handles all real-world data quality issues:
 
@@ -54,7 +54,7 @@ The pipeline handles all real-world data quality issues:
 
 ---
 
-## ⚙️ Feature Engineering
+## Feature Engineering
 
 Created 24 features from raw data:
 
@@ -85,7 +85,7 @@ For high-cardinality categorical variables:
 
 ---
 
-## 🤖 Model Selection
+## Model Selection
 
 **Algorithm**: Random Forest Regressor
 
@@ -109,7 +109,7 @@ RandomForestRegressor(
 
 ---
 
-## 🚀 How to Run Locally
+## How to Run Locally
 
 ### Prerequisites:
 - Python 3.8+
@@ -145,7 +145,7 @@ http://127.0.0.1:8000/
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 submission_project/
@@ -177,7 +177,7 @@ submission_project/
 
 ---
 
-## 🔍 Pipeline Architecture
+## Pipeline Architecture
 
 ```
 User Upload (CSV without Sale_Amount)
@@ -207,7 +207,7 @@ Output: CSV with Predicted_Sale_Amount column
 
 ---
 
-## 🎯 Key Technical Decisions
+## Key Technical Decisions
 
 ### 1. Serialization Approach
 - Used joblib with a `Wrapper` class to package entire pipeline
@@ -228,7 +228,7 @@ Predictions are inserted in the correct column position (after "Conversion Rate"
 
 ---
 
-## 📝 Assumptions & Limitations
+## Assumptions & Limitations
 
 ### Assumptions:
 1. **Date Format**: All dates are campaign launch dates
@@ -244,7 +244,7 @@ Predictions are inserted in the correct column position (after "Conversion Rate"
 
 ---
 
-## 🚀 Potential Improvements
+## Potential Improvements
 
 Given more time, the following enhancements could be implemented:
 
@@ -282,15 +282,15 @@ Given more time, the following enhancements could be implemented:
 
 ---
 
-## 📧 Contact & Submission
+## Contact & Submission
 
 **Challenge**: AdAstraa AI 24-Hour ML + Django Challenge  
 **Submission Date**: November 21, 2025  
-**Status**: Complete and Ready for Deployment ✅
+**Status**: Complete and Ready for Deployment 
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - **Python 3.8+**
 - **Django 3.2+**: Web framework
@@ -302,7 +302,7 @@ Given more time, the following enhancements could be implemented:
 
 ---
 
-## ✅ Testing Checklist
+## Testing Checklist
 
 Before submission, verify:
 
