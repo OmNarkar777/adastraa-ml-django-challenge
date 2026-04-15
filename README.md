@@ -1,4 +1,4 @@
-# AdAstraa AI - ML + Django Challenge
+# Sales_Prediction_System
 
 ## Project Overview
 
